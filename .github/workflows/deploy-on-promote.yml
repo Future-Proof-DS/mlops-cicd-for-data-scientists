@@ -1,5 +1,5 @@
 # The ML-specific half of CI/CD: redeploy when a new champion model is promoted
-# in your MLflow registry (Part 3), no code change required.
+# in your MLflow registry, no code change required.
 #
 # It runs on a custom "model-promoted" event that you fire from your promotion
 # step, for example:
